@@ -1,64 +1,75 @@
-Project Overview
+# Apple Search Ads Analytics Dashboard
 
-A responsive, animated, real-time analytics dashboard for Apple Search Ads (ASA) performance tracking built with modern React tooling. The application displays live KPIs, interactive charts, sortable/filterable tables, date and dimension filters, and smooth UI animations.
+This project is a comprehensive analytics dashboard for tracking Apple Search Ads performance, built as a frontend assignment. It features interactive charts, a detailed data table, and date-range filtering, all powered by React, Redux Toolkit, and Tailwind CSS.
 
-Core Goals
+This application implements the main dashboard page from the provided Figma design.
 
-Real-time metrics (impressions, taps, installs, CPA, ROAS, spend)
+🔗 **Figma Design Reference:** [View Design](https://www.figma.com/design/HdQf17TQGkKEmYL5hbjc4T/Task?node-id=0-1&t=n6CGxFcDKV4mbeKK-1)
 
-Interactive charts (time series, breakdowns, funnels)
+---
 
-Data table with server-side pagination & sorting (React Table)
+## 🚀 Live Demo
 
-Global filters (date range, campaign, country, device)
+Check out the live deployed version of the dashboard:
 
-Smooth animations with Framer Motion
+➡️ **[Live Demo URL](https://[your-demo-link.vercel.app])**
 
-Mobile-first, responsive layout using Tailwind CSS
+---
 
-State management with Redux Toolkit
+## 📸 Preview
 
-Tech Stack
+*(Replace this with an actual screenshot or GIF of your completed application)*
 
-Frontend: React 18+ (functional components & hooks)
+![Dashboard Preview](https://i.imgur.com/example.png)
 
-State: Redux Toolkit (slices, RTK Query optional)
+---
 
-Styling: Tailwind CSS
+## ✨ Features
 
-Animations: Framer Motion
+* **Responsive Dashboard:** A fully responsive UI built with Tailwind CSS, matching the Figma design.
+* **Key Metrics:** Displays crucial metrics (Impressions, Clicks, Spend, Revenue, etc.) in summary cards.
+* **Interactive Chart:** A line chart (using **Recharts**) to visualize performance trends over time.
+* **Data Table:** A comprehensive table (using **React Table**) showing detailed campaign data, including sorting and filtering.
+* **Global State Management:** Uses **Redux Toolkit** to manage the global state, including:
+    * Fetched campaign data
+    * Current date range filter
+    * Active filters for the table
+* **Smooth Animations:** Subtle hover and load-in animations using **Framer Motion** to enhance user experience.
+* **Date Filtering:** A custom date range picker component that filters the data displayed in the charts and table.
 
-Charts: Chart.js (via react-chartjs-2) or Recharts (examples for both)
+---
 
-Tables: React Table (v8+) for powerful data grid
+## 🛠️ Tech Stack
 
-Realtime: WebSockets (Socket.IO) or Server-Sent Events for live updates
+* **Frontend:** React 18+ (with Hooks)
+* **State Management:** Redux Toolkit
+* **Styling:** Tailwind CSS
+* **Charts:** Recharts
+* **Data Table:** React Table (TanStack Table v8)
+* **Animations:** Framer Motion
+* **Build Tool:** Vite (or Create React App)
+* **Deployment:** Vercel / Netlify
 
-Bundler: Vite (recommended) or Create React App
+---
 
-Features
+## 🔧 Getting Started
 
-Overview KPIs: Cards showing Live Impressions, Taps, Installs, CVR, CPA, ROAS, and Spend
+To run this project locally, follow these steps:
 
-Time Series: Interactive chart with zoom, hover, and dataset toggles
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/itsvishal24/appversal-react-deshboard.git]
+    cd [appversal-react-deshboard]
+    ```
 
-Breakdown Charts: Pie/Donut or stacked bar for campaigns, ad groups, countries
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-Conversion Funnel: Visual funnel chart showing steps from impression → tap → install → revenue
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
 
-Data Table: Paginated and sortable list of raw events or aggregated campaign rows
-
-Filtering: Date picker, search, multi-select campaign & country filters
-
-Export: CSV/Excel download of current table view
-
-Animations: Smooth card entrance, filter transitions, chart fades
-
-Responsive: Grid rearrangement for mobile, tablet, desktop
-
-Quickstart (Development)
-Prerequisites
-
-Node.js 18+ / npm 8+ or Yarn
-
-Git
+4.  Open [http://localhost:5173](http://localhost:5173) (or the port specified in your terminal) in your browser to see the application.
