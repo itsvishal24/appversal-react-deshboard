@@ -16,14 +16,6 @@ Check out the live deployed version of the dashboard:
 
 ---
 
-## 📸 Preview
-
-*(Replace this with an actual screenshot or GIF of your completed application)*
-
-![Dashboard Preview](https://i.imgur.com/example.png)
-
----
-
 ## ✨ Features
 
 * **Responsive Dashboard:** A fully responsive UI built with Tailwind CSS, matching the Figma design.
